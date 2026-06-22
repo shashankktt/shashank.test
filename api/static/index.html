@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShashGPT — for Ruchu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="shell">
+    <div class="app">
+      <header class="header">
+        <div class="avatar">
+          <span class="avatar-glow"></span>
+          <span>💗</span>
+        </div>
+        <div class="header-text">
+          <h1 class="logo">Shash<span>GPT</span></h1>
+          <p class="tagline">only for you, Ruchu</p>
+        </div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          here for you
+        </div>
+      </header>
+
+      <main class="chat" id="chat">
+        <div class="history-banner hidden" id="history-banner">
+          <span>💕</span> Past chats — scroll up to see everything
+        </div>
+        <div id="message-list"></div>
+        <div class="welcome" id="welcome">
+          <div class="welcome-heart">♡</div>
+          <h2>Hi Ruchu</h2>
+          <p>Shashank made this little corner just for you. Ask anything — he'll reply with all his love.</p>
+          <div class="chips">
+            <button type="button" class="chip" data-msg="Am I looking pretty today?">Am I pretty?</button>
+            <button type="button" class="chip" data-msg="How much do you love me?">How much you love me?</button>
+            <button type="button" class="chip" data-msg="Do you miss me?">Miss me?</button>
+            <button type="button" class="chip" data-msg="kaise ho">Kaise ho?</button>
+          </div>
+        </div>
+      </main>
+
+      <footer class="composer">
+        <div class="image-preview hidden" id="image-preview">
+          <img id="preview-img" alt="Selected photo" />
+          <button type="button" class="preview-remove" id="preview-remove" aria-label="Remove image">×</button>
+        </div>
+        <form id="chat-form" class="composer-row">
+          <input type="file" id="image-input" accept="image/*" hidden />
+          <button type="button" class="attach" id="attach-btn" aria-label="Add photo">+</button>
+          <input
+            type="text"
+            id="message-input"
+            placeholder="Say something, Ruchu..."
+            autocomplete="off"
+            maxlength="500"
+          />
+          <button type="submit" class="send" id="send-btn" aria-label="Send">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3.4 20.6l17.45-7.48a1 1 0 000-1.84L3.4 4.4a1 1 0 00-1.49.87v5.32a1 1 0 00.64.93l5.23 1.87-5.23 1.87a1 1 0 00-.64.93v5.32a1 1 0 001.49.87z"/>
+            </svg>
+          </button>
+        </form>
+        <p class="credit">with love, Shashank</p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=3"></script>
+</body>
+</html>
